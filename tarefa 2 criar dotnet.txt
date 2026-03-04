@@ -1,0 +1,102 @@
+Microsoft Windows [versão 10.0.19045.6466]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\edval>dotnet --indo
+Não foi possível executar porque o comando ou arquivo especificado não foi encontrado.
+Os possíveis motivos para isso incluem:
+  * Você digitou incorretamente um comando dotnet interno.
+  * Você pretendia executar um programa .NET, mas dotnet---indo não existe.
+  * Você pretendia executar uma ferramenta global, mas não foi possível encontrar um executável com prefixo dotnet com esse nome no PATH.
+
+C:\Users\edval>dotnet --info
+.NET SDK:
+ Version:           10.0.103
+ Commit:            c2435c3e0f
+ Workload version:  10.0.100-manifests.a62d7899
+ MSBuild version:   18.0.11+c2435c3e0
+
+Ambiente de runtime:
+ OS Name:     Windows
+ OS Version:  10.0.19045
+ OS Platform: Windows
+ RID:         win-x64
+ Base Path:   C:\Program Files\dotnet\sdk\10.0.103\
+
+Cargas de trabalho do .NET instaladas:
+Não há cargas de trabalho instaladas para exibir.
+Configurado para usar workload sets ao instalar novos manifestos.
+Nenhum conjunto de cargas de trabalho está instalado. Execute "dotnet workload restore" para instalar um conjunto de cargas de trabalho.
+
+Host:
+  Version:      10.0.3
+  Architecture: x64
+  Commit:       c2435c3e0f
+
+.NET SDKs installed:
+  10.0.103 [C:\Program Files\dotnet\sdk]
+
+.NET runtimes installed:
+  Microsoft.AspNetCore.App 10.0.3 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+  Microsoft.NETCore.App 10.0.3 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+  Microsoft.WindowsDesktop.App 10.0.3 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+
+Other architectures found:
+  None
+
+Environment variables:
+  Not set
+
+global.json file:
+  Not found
+
+Learn more:
+  https://aka.ms/dotnet/info
+
+Download .NET:
+  https://aka.ms/dotnet/download
+
+C:\Users\edval>dotnet new console
+O modelo "Aplicativo do Console" foi criado com êxito.
+
+Processando ações pós-criação...
+Restaurando C:\Users\edval\edval.csproj:
+A restauração foi bem-sucedida.
+
+
+
+C:\Users\edval>cd laboratorios-algprog\01
+O sistema não pode encontrar o caminho especificado.
+
+C:\Users\edval>cd C:\Users\edval\Desktop\laboratorios-algprog\01
+
+C:\Users\edval\Desktop\laboratorios-algprog\01>mkdir LabDotnet
+
+C:\Users\edval\Desktop\laboratorios-algprog\01>cd LabDotnet
+
+C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet>dotnet new console -n OlaMundo
+O modelo "Aplicativo do Console" foi criado com êxito.
+
+Processando ações pós-criação...
+Restaurando C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet\OlaMundo\OlaMundo.csproj:
+A restauração foi bem-sucedida.
+
+
+
+C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 3A64-58E9
+
+ Pasta de C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet
+
+04/03/2026  20:13    <DIR>          .
+04/03/2026  20:13    <DIR>          ..
+04/03/2026  20:13    <DIR>          OlaMundo
+               0 arquivo(s)              0 bytes
+               3 pasta(s)   39.579.082.752 bytes disponíveis
+
+C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet>cd OlaMundo
+
+C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet\OlaMundo>dotnet run
+Hello, World!
+
+C:\Users\edval\Desktop\laboratorios-algprog\01\LabDotnet\OlaMundo>
